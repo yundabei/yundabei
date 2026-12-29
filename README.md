@@ -30,9 +30,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=light" />
-    <img src="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=light" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Cts%2Cjs%2Cvite%2Chtml%2Ccss%2Csass%2Cnodejs%2Cphp%2Cwordpress%2Cmysql%2Cnginx%2Cdocker%2Ccloudflare%2Clinux%2Cgit%2Cfigma&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Cts%2Cjs%2Cvite%2Chtml%2Ccss%2Csass%2Cnodejs%2Cphp%2Cwordpress%2Cmysql%2Cnginx%2Cdocker%2Ccloudflare%2Clinux%2Cgit%2Cfigma&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=vue%2Creact%2Cts%2Cjs%2Cvite%2Chtml%2Ccss%2Csass%2Cnodejs%2Cphp%2Cwordpress%2Cmysql%2Cnginx%2Cdocker%2Ccloudflare%2Clinux%2Cgit%2Cfigma&perline=9&theme=light" alt="Tech Stack" />
   </picture>
 </div>
 
