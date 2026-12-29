@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="0 0 720 142" fill="none" role="img" aria-label="Joy Ju GitHub Stats">
+  <defs>
+    <clipPath id="simple-bar-dark">
+      <rect x="368" y="58" width="324" height="8" rx="4"/>
+    </clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="718" height="140" rx="14" fill="#161b19" stroke="#2c3531" stroke-width="1.2"/>
+
+  <!-- Left: GitHub Stats -->
+  <text x="28" y="34" class="f" font-size="12.5" font-weight="700" fill="#ebe3d3">GitHub Stats</text>
+  <text x="320" y="34" text-anchor="end" class="f" font-size="11" fill="#9a9386">Since 2017</text>
+
+  <g transform="translate(28, 54)">
+    <text x="0" y="16" class="f" font-size="20" font-weight="700" fill="#ebe3d3">53</text>
+    <text x="0" y="34" class="f" font-size="11.5" fill="#9a9386">Contributions</text>
+
+    <text x="108" y="16" class="f" font-size="20" font-weight="700" fill="#ebe3d3">9</text>
+    <text x="108" y="34" class="f" font-size="11.5" fill="#9a9386">Stars</text>
+
+    <text x="192" y="16" class="f" font-size="20" font-weight="700" fill="#ebe3d3">22</text>
+    <text x="192" y="34" class="f" font-size="11.5" fill="#9a9386">Commits</text>
+
+    <text x="268" y="16" class="f" font-size="20" font-weight="700" fill="#ebe3d3">2</text>
+    <text x="268" y="34" class="f" font-size="11.5" fill="#9a9386">PRs</text>
+  </g>
+  <text x="28" y="120" class="f" font-size="10.5" fill="#9a9386">Updated 2026-12-29 · @yundabei</text>
+
+  <!-- Vertical Divider -->
+  <line x1="344" y1="22" x2="344" y2="120" stroke="#262f2b" stroke-width="1"/>
+
+  <!-- Right: Languages -->
+  <text x="368" y="34" class="f" font-size="12.5" font-weight="700" fill="#ebe3d3">Top Languages</text>
+  <rect x="368" y="58" width="324" height="8" rx="4" fill="#252e2a"/>
+  <g clip-path="url(#simple-bar-dark)">
+    <rect x="368" y="58" width="97" height="8" fill="#3b82f6"/>
+    <rect x="465" y="58" width="83" height="8" fill="#41b883"/>
+    <rect x="548" y="58" width="80" height="8" fill="#e5b822"/>
+    <rect x="628" y="58" width="33" height="8" fill="#19b8a9"/>
+  </g>
+  
+      <g transform="translate(368, 84)">
+        <circle cx="5" cy="6" r="4" fill="#3b82f6"/>
+        <text x="16" y="10" class="f" font-size="12" font-weight="600" fill="#ebe3d3">TypeScript</text>
+        <text x="148" y="10" text-anchor="end" class="f" font-size="11.5" font-weight="500" fill="#9a9386">29.8%</text>
+      </g>
+      <g transform="translate(536, 84)">
+        <circle cx="5" cy="6" r="4" fill="#41b883"/>
+        <text x="16" y="10" class="f" font-size="12" font-weight="600" fill="#ebe3d3">Vue</text>
+        <text x="148" y="10" text-anchor="end" class="f" font-size="11.5" font-weight="500" fill="#9a9386">25.5%</text>
+      </g>
+      <g transform="translate(368, 108)">
+        <circle cx="5" cy="6" r="4" fill="#e5b822"/>
+        <text x="16" y="10" class="f" font-size="12" font-weight="600" fill="#ebe3d3">JavaScript</text>
+        <text x="148" y="10" text-anchor="end" class="f" font-size="11.5" font-weight="500" fill="#9a9386">24.7%</text>
+      </g>
+      <g transform="translate(536, 108)">
+        <circle cx="5" cy="6" r="4" fill="#19b8a9"/>
+        <text x="16" y="10" class="f" font-size="12" font-weight="600" fill="#ebe3d3">CSS</text>
+        <text x="148" y="10" text-anchor="end" class="f" font-size="11.5" font-weight="500" fill="#9a9386">10.3%</text>
+      </g>
+</svg>

@@ -1,15 +1,49 @@
-<h1 align="center">Hi 👋, I'm Joy Ju</h1>
-<h3 align="center">A passionate frontend developer from China</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yundabei&label=Profile%20views&color=0e75b6&style=flat" alt="yundabei" /> </p>
+# Hi 👋, I'm Joy Ju
 
-- 📝 I regularly write articles on [https://qianduanlu.com](https://qianduanlu.com)
+**Full-Stack Web Developer · WordPress & SEO Architect · Self-Hosting & AI Tinkerer**
 
-- 📫 How to reach me **yundabei@gmail.com**
+全栈开发 · WordPress / 技术 SEO & GEO · HomeLab & AI 折腾玩家
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yundabei)](https://github.com/anuraghazra/github-readme-stats)
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yundabei&show_icons=true&locale=en" alt="yundabei" /></p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+[![Profile Views](https://komarev.com/ghpvc/?username=yundabei&label=Profile%20Views&color=18a89c&style=flat-square)](https://github.com/yundabei)
+[![Blog](https://img.shields.io/badge/Blog-qianduanlu.com-5aa426?style=flat-square&logo=rss&logoColor=white)](https://qianduanlu.com)
+[![Email](https://img.shields.io/badge/Email-yundabei%40gmail.com-d97757?style=flat-square&logo=gmail&logoColor=white)](mailto:yundabei@gmail.com)
 
+</div>
 
+---
+
+### 🚀 About Me · 关于我
+
+- 🌐 **Web & WordPress Architecture:** Building and maintaining high-performance, multi-site global B2B websites with **WordPress (Bricks Builder, WooCommerce)**, **PHP**, **Nginx**, and **Cloudflare**.
+- 💻 **Frontend & Full-Stack:** Crafting modern web apps, custom plugins, and APIs using **Vue 3**, **TypeScript**, **Vite**, **Node.js**, and **MySQL**.
+- 📈 **Technical SEO & GEO:** Deep into structured data, performance optimization, analytics (**GA4 / GTM / GSC**), and **Generative Engine Optimization (GEO)** (`llms.txt` & AI search readiness).
+- 🤖 **AI Workflows & Automation:** Exploring AI coding agents, **MCP** integrations, **n8n** automations, and self-hosted AI bots.
+- 🏠 **HomeLab & Networking:** Running a personal NAS & Docker Compose stack, flashing **OpenWrt**, and tinkering with mesh networking (`WireGuard` / `Tailscale` / `sing-box`).
+- 📝 **Writing:** Sharing tech notes and web dev logs at [qianduanlu.com](https://qianduanlu.com)（前端路漫漫）.
+- 🐱 **Off-Screen:** 3D printing functional gadgets, tuning PC hardware, and serving a 5kg cat.
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=vue,react,ts,js,vite,html,css,sass,nodejs,php,wordpress,mysql,nginx,docker,cloudflare,linux,git,figma&perline=9&theme=light" alt="Tech Stack" />
+  </picture>
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="Joy Ju's GitHub Stats" src="./assets/stats-light.svg" width="720" />
+  </picture>
+</div>
